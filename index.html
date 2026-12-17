@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name</title>
+  <meta name="description" content="Personal website of Your Name: news, research and music.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #eef2f4;
+      --surface: #ffffff;
+      --ink: #1b2a33;
+      --muted: #5a6b75;
+      --line: #cfd9de;
+      --accent: #1f6f78;
+      --accent-ink: #ffffff;
+      --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+      --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131c21;
+        --surface: #1a252c;
+        --ink: #e6eef1;
+        --muted: #9fb0b9;
+        --line: #2c3b44;
+        --accent: #5cc0ca;
+        --accent-ink: #10191e;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 1.125rem;
+      line-height: 1.65;
+      display: grid;
+      grid-template-columns: 17rem 1fr;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .side {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      padding: 2.5rem 2rem;
+      border-right: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .name {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 1.75rem;
+      line-height: 1.1;
+      margin: 0;
+    }
+    .tagline { margin: .5rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.4; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .25rem; }
+    nav a {
+      display: block;
+      padding: .45rem .75rem;
+      margin-left: -.75rem;
+      border-radius: 6px;
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: 1.125rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    nav a:hover { background: var(--surface); }
+    nav a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+    /* Content */
+    main { padding: 3.5rem clamp(1.5rem, 6vw, 5rem) 5rem; max-width: 52rem; }
+    section[hidden] { display: none; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0; }
+    h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); font-weight: 700; margin-bottom: 1.5rem; }
+    h2 { font-size: 1.35rem; font-weight: 700; margin: 2.5rem 0 .75rem; }
+    h3 { font-size: 1.1rem; font-weight: 500; }
+    p { margin: 0 0 1rem; max-width: 40rem; }
+    main a { color: var(--accent); text-underline-offset: 3px; }
+
+    .photo {
+      width: 9rem; height: 9rem; border-radius: 50%;
+      background: var(--line);
+      display: grid; place-items: center;
+      color: var(--muted); font-family: var(--display); font-size: .85rem;
+      margin-bottom: 1.5rem;
+      object-fit: cover;
+    }
+
+    .entries { list-style: none; margin: 0; padding: 0; }
+    .entries li {
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      gap: 1rem;
+      padding: 1rem 0;
+      border-top: 1px solid var(--line);
+    }
+    .entries li:last-child { border-bottom: 1px solid var(--line); }
+    .entries time { color: var(--muted); font-size: 1rem; }
+    .entries p { margin: .15rem 0 0; color: var(--muted); font-size: 1rem; }
+
+    .pub em { color: var(--muted); }
+
+    footer { margin-top: 4rem; color: var(--muted); font-size: .95rem; }
+
+    /* Mobile */
+    @media (max-width: 760px) {
+      body { grid-template-columns: 1fr; }
+      .side {
+        position: static; height: auto;
+        border-right: 0; border-bottom: 1px solid var(--line);
+        padding: 1.5rem 1.5rem 1rem; gap: 1rem;
+      }
+      nav ul { grid-auto-flow: column; justify-content: start; gap: .25rem; overflow-x: auto; }
+      nav a { margin-left: 0; padding: .4rem .7rem; }
+      main { padding-top: 2rem; }
+      .entries li { grid-template-columns: 1fr; gap: .25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+
+  <header class="side">
+    <div>
+      <p class="name">Andreas Kofler, PhD</p>
+      <p class="tagline">Researcher in MR Image Reconstruction based in Berlin.</p>
+    </div>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#music">Music</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home">
+      <div class="photo" role="img" aria-label="Placeholder for your photo">Your photo</div>
+      <p>I am a researcher at Physikalisch-Technische Bundesantstalt (PTB) in Berlin, working on Magnetric Resonance 
+        (MR) image reconstruction. Outside of work, I every now and then compose some music.</p>
+      <p>Here, you can find the latest news, some research and some of my music :) </p>
+
+      <h2>Contact</h2>
+      <p>
+        Email: <a>andreas[dot]kofler(at)ptb[dot].de</a><br>
+        GitHub: <a href="https://github.com/koflera">github.com/koflera</a>
+      </p>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" hidden>
+      <h1>News</h1>
+      <ul class="entries">
+        <li>
+          <time datetime="2026-12-01">Dec 2026</time>
+          <div>
+            <h3>New paper accepted</h3>
+            <p>Our paper on [topic] was accepted at [venue].</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-10-15">Oct 2026</time>
+          <div>
+            <h3>Invited talk</h3>
+            <p>I’ll be speaking at [event] in [city].</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-09-05">Sep 2026</time>
+          <div>
+            <h3>New single released</h3>
+            <p>“Track Title” is now available. Listen on the Music page.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research" hidden>
+      <h1>Research</h1>
+      <p>I’m interested in [topic one], [topic two] and [topic three]. Replace this paragraph with a short summary of what you work on and why it matters.</p>
+
+      <h2>Selected publications</h2>
+      <ul class="entries">
+        <li class="pub">
+          <time>2026</time>
+          <div>
+            <h3><a href="#">Title of your paper</a></h3>
+            <p>You, Coauthor One, Coauthor Two. <em>Journal or Conference Name.</em></p>
+          </div>
+        </li>
+        <li class="pub">
+          <time>2025</time>
+          <div>
+            <h3><a href="#">Title of another paper</a></h3>
+            <p>You, Coauthor One. <em>Journal or Conference Name.</em></p>
+          </div>
+        </li>
+      </ul>
+
+      <h2>Projects</h2>
+      <p>List open-source code, datasets or ongoing projects here, with links to their GitHub repositories.</p>
+    </section>
+
+    <!-- MUSIC -->
+    <section id="music" hidden>
+      <h1>Music</h1>
+      <p>A short description of your music: genre, instruments, influences.</p>
+
+      <h2>Releases</h2>
+      <ul class="entries">
+        <li>
+          <time>2026</time>
+          <div>
+            <h3>Track Title</h3>
+            <p>Single. <a href="#">Listen on Bandcamp</a></p>
+          </div>
+        </li>
+        <li>
+          <time>2025</time>
+          <div>
+            <h3>Album Title</h3>
+            <p>Album, 8 tracks. <a href="#">Listen on Spotify</a></p>
+          </div>
+        </li>
+      </ul>
+
+      <!-- To embed a player, paste the iframe code from Bandcamp, SoundCloud or Spotify here. -->
+    </section>
+
+    <footer>© <span id="year">2026</span> Your Name</footer>
+  </main>
+
+  <script>
+    (function () {
+      var ids = ["home", "news", "research", "music"];
+      var links = document.querySelectorAll("nav a");
+
+      function show() {
+        var id = location.hash.replace("#", "");
+        if (ids.indexOf(id) === -1) id = "home";
+        ids.forEach(function (s) {
+          document.getElementById(s).hidden = (s !== id);
+        });
+        links.forEach(function (a) {
+          if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "page");
+          else a.removeAttribute("aria-current");
+        });
+        document.title = (id === "home" ? "" : id.charAt(0).toUpperCase() + id.slice(1) + " · ") + "Your Name";
+        window.scrollTo(0, 0);
+      }
+
+      window.addEventListener("hashchange", show);
+      document.getElementById("year").textContent = new Date().getFullYear();
+      show();
+    })();
+  </script>
+</body>
+</html>
