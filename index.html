@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
-  <meta name="description" content="Personal website of Your Name: news, research and music.">
+  <title>Andreas Kofler</title>
+  <meta name="description" content="Personal website of Andreas Kofler: news, research and music.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -155,16 +155,39 @@
 
     <!-- HOME -->
     <section id="home">
-      <div class="photo" role="img" aria-label="Placeholder for your photo">Your photo</div>
+      <div class="photo" role="img" aria-label="photo"><img class="photo" src="photo.jpeg" alt="Andreas Kofler"></div>
       <p>I am a researcher at Physikalisch-Technische Bundesantstalt (PTB) in Berlin, working on Magnetric Resonance 
-        (MR) image reconstruction. Outside of work, I every now and then compose some music.</p>
+        (MR) image reconstruction in Christoph Kolbitsch's 
+        <a href="https://www.ptb.de/cms/en/ptb/fachabteilungen/abt8/fb-81/ag-813/"><em>Quantitative MRI</em></a> group. 
+        Outside of work, I enjoy 
+        bouldering, cooking vegan/vegetarian food, biking and hiking, and composing music. Every now and then, I even 
+        manage to release  some track.</p>
       <p>Here, you can find the latest news, some research and some of my music :) </p>
+      <div class="home">
+        <br>
+        <h3>Education</h3>
+          <ul class="fa-ul", style="line-height:100%;font-size: inherit;" >
+            <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><b>PhD in Medical Imaging</b>, 2017-2021
+              <br>
+              <span style="font-size: smaller;">Charité - Universitätsmedizin Berlin, Germany</span>
+            </li>
+            <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><b>Master in Technical Mathematics</b>, 2014-2015
+              <br>
+              <span style="font-size: smaller;">University of Innsbruck, Innsbruck, Austria</span>
+            </li>
+            <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><b>Bachelor in Technical Mathematics</b>, 2010-2014<br>
+              <span style="font-size: smaller;">University of Innsbruck, Innsbruck, Austria</span>
+            </li>
+            </ul>
+      </div>
 
       <h2>Contact</h2>
       <p>
-        Email: <a>andreas[dot]kofler(at)ptb[dot].de</a><br>
-        GitHub: <a href="https://github.com/koflera">github.com/koflera</a>
+        Email: andreas[dot]kofler(at)ptb[dot]de<br>
+        GitHub: <a href="https://github.com/koflera">github.com/koflera</a><br>
       </p>
+
+      
     </section>
 
     <!-- NEWS -->
@@ -174,81 +197,250 @@
         <li>
           <time datetime="2026-12-01">Dec 2026</time>
           <div>
-            <h3>New paper accepted</h3>
-            <p>Our paper on [topic] was accepted at [venue].</p>
+            <h3>Dictionary Learning and Plug-and-Play in MRpro.</h3>
+            <p><a href="https://github.com/PTB-MR/mrpro">
+              MRpro</a> now enables  
+              <a href="https://docs.mrpro.rocks/_notebooks/dictionary_learning_reconstruction.html">
+              patch-based dictionary learning</a> and provides a 
+              <a href="https://docs.mrpro.rocks/_notebooks/pnp_reconstruction_low_field.html">
+              Plug-an-Play Reconstruction class</a> for which you can use your favourite off-the-shelf Gaussian
+              denoiser. </p>
+
+            <p>Unbelievably, I also released another song &#127797;. Check out 
+                <a href="https://soundcloud.com/infected-cactus/infected-cactus-mescaline-1">
+              Mescaline Mirage</a> on Soundcloud. </p>
+              
+              <p>Further, I became a <a href="https://mathplus.de/">MATH+</a> research member.</p>
+          </div>
+        </li> 
+        <li>
+          <time datetime="2026-11-01">Nov 2026</time>
+          <div>
+            <h3>New Infected Cactus Song released &#127797;.</h3>
+            <p>After more than one and a half year, I finally released again a song. Check out 
+              <a href="https://soundcloud.com/infected-cactus/infected-cactus-succulent">
+              Succulent Raves</a> on Soundcloud.</p>
           </div>
         </li>
         <li>
-          <time datetime="2026-10-15">Oct 2026</time>
+          <time datetime="2026-10-01">Oct 2026</time>
           <div>
-            <h3>Invited talk</h3>
-            <p>I’ll be speaking at [event] in [city].</p>
+            <h3>GIP 2026.</h3>
+            <p>The  <a href="https://www.ptb.de/7th-annual-gip-meeting/startseite">
+              7th Annual GIP Meeting</a> took place at PTB, which I co-organized together with other people. </p>
+            <p>I also visited  <a href="https://sites.google.com/view/lucacalatroni/home?pli=1&authuser=0">
+              Luca Calatroni</a> at MALGA in Genoa, Italy. </p>
           </div>
         </li>
         <li>
-          <time datetime="2026-09-05">Sep 2026</time>
+          <time datetime="2026-09-01">Sep 2026</time>
           <div>
-            <h3>New single released</h3>
-            <p>“Track Title” is now available. Listen on the Music page.</p>
+            <h3>ICIP 2026.</h3>
+            <p>I went to Tampere to present our <a href="https://ieeexplore.ieee.org/document/11630112">
+              paper</a> at the <em> ICIP 2026</em> conference and showed how to implement the method with <a href="https://github.com/PTB-MR/mrpro">
+              MRpro</a> in a <em> Show and Tell</em> session.
+
+            <p>We also held a small internal hackathon at PTB, where we started to implement a Plug-and-Play
+              reconstruction class and several denoising algorithms for <a href="https://github.com/PTB-MR/mrpro">
+              MRpro</a>.
+            </p>
+
+            <p>Further, <a href="https://www.damtp.cam.ac.uk/research/cia/person/ttv22">
+              Troy</a> uploaded our <a href="https://arxiv.org/pdf/2609.04019">
+              DREAM paper</a> for learning adaptive regularization parameter maps for TV and TGV
+              in a zero-shot manner to arXiv.
+            </p>
+
           </div>
         </li>
+        <li>
+          <time datetime="2026-08-01">Aug 2026</time>
+          <div>
+            <h3>New Preprint.</h3>
+            <p><a href="https://kostaspapafitsoros.weebly.com/">
+              Kostas</a>  uploaded our <a href="https://arxiv.org/abs/2608.25127">
+              review</a> on learning adpative regularization parameters to arXiv.
+            </p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-07-01">Jul 2026</time>
+          <div>
+            <h3>AIMS 2026.</h3>
+            <p>I went to Athens to present <a href="https://github.com/PTB-MR/mrpro">
+              MRpro</a> at the 15th <em>AIMS Conference on Dynamical Systems, Differential Equations and Applications 
+                2026</em>
+              in the minisymposium <em>New Developments on Open-Source Software for Inverse Problems</em>.
+            </p>
+          </div>
+        </li>
+        
+        
       </ul>
     </section>
 
     <!-- RESEARCH -->
     <section id="research" hidden>
       <h1>Research</h1>
-      <p>I’m interested in [topic one], [topic two] and [topic three]. Replace this paragraph with a short summary of what you work on and why it matters.</p>
+      <p>In my research, I develop image reconstruction
+          methods for Magnetic Resonance Imaging (MRI). Thereby, my interests lie at the intersection of data-driven 
+          and model-based methods.</p>
+
+          For my complete list of publications, see my <a href="https://scholar.google.de/citations?user=JfnlSg0AAAAJ&hl=de&oi=ao">Google Scholar</a>.<br>
 
       <h2>Selected publications</h2>
       <ul class="entries">
         <li class="pub">
           <time>2026</time>
           <div>
-            <h3><a href="#">Title of your paper</a></h3>
-            <p>You, Coauthor One, Coauthor Two. <em>Journal or Conference Name.</em></p>
+            <h3><a href="https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/nbm.70405">
+              MRpro: Open Framework for Model‐Based, Learned, and Quantitative MR Imaging—Application to 
+              Low‐Field MRI.</a></h3>
+            <p>Felix Frederik Zimmermann, Patrick Schuenke, Christoph S Aigner, Bill A Bernhardt, Mara Guastini, 
+              Johannes Hammacher, Helge Herthum, Noah Jaitner, Andreas Kofler, Leonid Lunin, Stefan Martin, 
+              Catarina Redshaw Kranich, Jakob Schattenfroh, David Schote, Yanglei Wu, Christoph Kolbitsch. <em>
+            <p></p>NMR in Biomedicine.</em></p>
           </div>
         </li>
         <li class="pub">
           <time>2025</time>
           <div>
-            <h3><a href="#">Title of another paper</a></h3>
-            <p>You, Coauthor One. <em>Journal or Conference Name.</em></p>
+            <h3><a href="https://ieeexplore.ieee.org/abstract/document/11226665">
+              Learning Spatially Adaptive &ell;<sub>1</sub>-Norms Weights for Convolutional Synthesis Regularization.</a></h3>
+            <p>Andreas Kofler, Luca Calatroni, Christoph Kolbitsch, Kostas Papafitsoros. <em>
+            <p></p>European Signal Signal Processing Conference (EUSIPCO) 2025.</em></p>
           </div>
         </li>
+        <li class="pub">
+          <time>2024</time>
+          <div>
+            <h3><a href="https://ieeexplore.ieee.org/abstract/document/10499888">
+              PINQI: an end-to-end physics-informed approach to learned quantitative MRI reconstruction.</a></h3>
+            <p>Felix F Zimmermann, Christoph Kolbitsch, Patrick Schuenke, Andreas Kofler. <em>
+            <p></p>IEEE Transactions on Computational Imaging.</em></p>
+          </div>
+        </li>
+        <li class="pub">
+          <time>2023</time>
+          <div>
+            <h3><a href="https://epubs.siam.org/doi/abs/10.1137/23M1552486">
+              Learning Regularization Parameter-Maps for Variational Image Reconstruction Using Deep Neural Networks 
+              and Algorithm Unrolling.</a></h3>
+            <p>Andreas Kofler, Fabian Altekrüger, Fatima Antarou Ba, Christoph Kolbitsch, Evangelos Papoutsellis, 
+              David Schote, Clemens Sirotenko, Felix Frederik Zimmermann, Kostas Papafitsoros. <em>
+            <p></p>SIAM Journal on Imaging Sciences.</em></p>
+          </div>
+        </li>
+        <li class="pub">
+          <time>2021</time>
+          <div>
+            <h3><a href="https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.14809">
+              An end‐to‐end‐trainable iterative network architecture for accelerated radial multi‐coil 2D cine MR image reconstruction.</a></h3>
+            <p>Andreas Kofler, Markus Haltmeier, Tobias Schaeffter, Christoph Kolbitsch. <em>
+            <p></p>Medical Physics.</em></p>
+          </div>
+        </li>
+        <li class="pub">
+          <time>2020</time>
+          <div>
+            <h3><a href="https://iopscience.iop.org/article/10.1088/1361-6560/ab990e/meta">
+              Neural networks-based regularization for large-scale medical image reconstruction.</a></h3>
+            <p>Andreas Kofler, Markus Haltmeier, Tobias Schaeffter, Marc Kachelrieß, Marc Dewey, Christian Wald, Christoph Kolbitsch. <em>
+            <p></p>IOP Physics in Medicine and Biology.</em></p>
+          </div>
+        </li>
+        <li class="pub">
+          <time>2019</time>
+          <div>
+            <h3><a href="https://ieeexplore.ieee.org/abstract/document/8793147">
+              Spatio-temporal deep learning-based undersampling artefact reduction for 2D radial cine MRI with limited training data.</a></h3>
+            <p>Andreas Kofler, Marc Dewey, Tobias Schaeffter, Christian Wald, Christoph Kolbitsch. <em>
+            <p></p>IEEE Transactions on Medical Imaging.</em></p>
+          </div>
+        </li>
+        
       </ul>
 
-      <h2>Projects</h2>
-      <p>List open-source code, datasets or ongoing projects here, with links to their GitHub repositories.</p>
+      <h2>Ongoing Projects</h2>
+      <p><a href="https://github.com/PTB-MR/mrpro">
+              MRpro</a> is our in-house open-source MR image reconstruction software, where I also contribute.</p>
     </section>
 
     <!-- MUSIC -->
     <section id="music" hidden>
       <h1>Music</h1>
-      <p>A short description of your music: genre, instruments, influences.</p>
+      <p>My eletctronic music project is called <em>Infected Cactus</em> &#127797;. Very occasionally, I release tracks on 
+        SoundCloud, see <a href="https://soundcloud.com/infected-cactus">Infected Cactus</a>.
+
+
+        </p>My - also succulent-related - Deathcore metal project <em>My Dying Cactus</em> still needs some polishing
+        before I can release anything. Stay tuned for updates! &#129304;
+
+</p>
+      </p>
 
       <h2>Releases</h2>
       <ul class="entries">
         <li>
-          <time>2026</time>
+          <time>Dec 2026</time>
           <div>
-            <h3>Track Title</h3>
-            <p>Single. <a href="#">Listen on Bandcamp</a></p>
+            <h3>Mescaline Mirage</h3>
+            <iframe width="50%" height="150" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2446336602&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
           </div>
         </li>
         <li>
-          <time>2025</time>
+          <time>Nov 2026</time>
           <div>
-            <h3>Album Title</h3>
-            <p>Album, 8 tracks. <a href="#">Listen on Spotify</a></p>
+            <h3>Succulent Raves</h3>
+            <iframe width="50%" height="150" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2434073298&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+          </div>
+        </li>
+        <li>
+          <time>May 2025</time>
+          <div>
+            <h3>Dark 'N' Thorny</h3>
+            <iframe width="50%" height="150" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2092254447&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+          </div>
+        </li>
+        <li>
+          <time>Jan 2025</time>
+          <div>
+            <h3>Saxy Cactus</h3>
+            <iframe width="50%" height="150" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2018754517&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+          </div>
+        </li>
+        <li>
+          <time>Dec 2024</time>
+          <div>
+            <h3>Rêves Succulents</h3>
+            <iframe width="50%" height="150" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1985566827&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+          </div>
+        </li>
+        <li>
+          <time>Nov 2024</time>
+          <div>
+            <h3>Cactus on Fire</h3>
+            <iframe width="50%" height="150" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1961424131&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+          </div>
+        </li>
+        <li>
+          <time>May 2024</time>
+          <div>
+            <h3>Infected Cactus</h3>
+            <iframe width="50%" height="150" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" 
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1811832669&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
           </div>
         </li>
       </ul>
-
-      <!-- To embed a player, paste the iframe code from Bandcamp, SoundCloud or Spotify here. -->
     </section>
 
-    <footer>© <span id="year">2026</span> Your Name</footer>
+    <footer>© <span id="year">2026</span> Andreas Kofler</footer>
   </main>
 
   <script>
@@ -266,7 +458,7 @@
           if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "page");
           else a.removeAttribute("aria-current");
         });
-        document.title = (id === "home" ? "" : id.charAt(0).toUpperCase() + id.slice(1) + " · ") + "Your Name";
+        document.title = (id === "home" ? "" : id.charAt(0).toUpperCase() + id.slice(1) + " · ") + "Andreas Kofler";
         window.scrollTo(0, 0);
       }
 
